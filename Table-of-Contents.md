@@ -1,0 +1,1 @@
+[1. Installation Instructions](https://github.com/wbuchanan/brewscheme/wiki/Installation)
